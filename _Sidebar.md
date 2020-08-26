@@ -1,6 +1,7 @@
 * [Home](Home)
 * Quick Links
   * [Getting Started](getting-started)
-  * [Installation](Installation-guide)
   * [Install](Installation)
+* Installation
+  * [Installation Guide](Installation-guide)
 
